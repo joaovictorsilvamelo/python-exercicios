@@ -9,3 +9,5 @@ Exercícios realizados em Python com base nos problemas do site [beecrowd](https
 ## Sobre
 
 Repositório de estudo de lógica de programação e fundamentos de Python. As soluções registram a prática e a evolução dos exercícios.
+
+Os arquivos seguem o formato de entrada e saída aceito pelo beecrowd. Também mantenho uma versão interativa, com perguntas ao usuário e mensagens na tela, para facilitar a execução e o entendimento.
